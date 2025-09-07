@@ -1,0 +1,10 @@
+module TL_system (TL_A, TL_B, TL_C, clk, rst_n, PEDAST_SW, START, count); //
+
+input PEDAST_SW, START, clk, rst_n; //
+output [2:0] TL_A, TL_B, TL_C; // 
+output [3:0] count ;// 
+
+module T_junction_TL(TL_A, TL_B, TL_C, clk, rst_n, PEDAST_SW, START); //
+binary_to_BCD (count, bcd1, bcd0);
+
+endmodule
